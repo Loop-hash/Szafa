@@ -1,0 +1,13 @@
+reserved BŁĄD brak konfiguracji Algolii na https://www.reserved.com/pl/pl/wyprzedaz
+cropp BŁĄD brak konfiguracji Algolii na https://www.cropp.com/pl/pl/wyprzedaz
+house BŁĄD brak konfiguracji Algolii na https://www.housebrand.com/pl/pl/sale
+mohito BŁĄD brak konfiguracji Algolii na https://www.mohito.com/pl/pl/sale
+sinsay BŁĄD brak konfiguracji Algolii na https://www.sinsay.com/pl/pl/
+  zara kat 2436823 status 200 + 93
+  zara kat 2419724 status 200 + 157
+  zara kat 2419737 status 200 + 157
+  Zara: 407
+  CCC: 2250 (stron 109)
+dostępność: sprawdzono 4500, dostępne 0, wyprzedane 0, błędów 4500
+po odrzuceniu wyprzedanych: 14422 z 14422
+RAZEM 14422 {'reserved': 'błąd: brak konfiguracji Algolii na https://www.reserved.com/pl/pl/wyprzedaz', 'cropp': 'błąd: brak konfiguracji Algolii na https://www.cropp.com/pl/pl/wyprzedaz', 'house': 'błąd: brak konfiguracji Algolii na https://www.housebrand.com/pl/pl/sale', 'mohito': 'błąd: brak konfiguracji Algolii na https://www.mohito.com/pl/pl/sale', 'sinsay': 'błąd: brak konfiguracji Algolii na https://www.sinsay.com/pl/pl/', 'zara': 407, 'ccc': 2250}
