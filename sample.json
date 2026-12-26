@@ -1,0 +1,101 @@
+[
+ {
+  "id": "reserved:680KE-01X",
+  "shop": "reserved",
+  "brand": "Reserved",
+  "name": "Bluza z bawełną",
+  "url": "https://www.reserved.com/pl/pl/bluza-z-bawelna-680ke-01x",
+  "img": [
+   "https://static.reserved.com/media/catalog/product/cache/850/a4e40ebdc3e371adff845072e1c73f37/6/8/680KE-01X-002-1-1384399_1.jpg"
+  ],
+  "price": 99.99,
+  "old": 139.99,
+  "low30": 139.99,
+  "sex": "k",
+  "cat": "bluzy",
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "color": "złamana biel",
+  "low": false,
+  "chk": "2026-12-25",
+  "first": "2026-12-23",
+  "min": 99.99,
+  "hist": [
+   [
+    "2026-12-23",
+    99.99
+   ]
+  ]
+ },
+ {
+  "id": "reserved:914OM-50J",
+  "shop": "reserved",
+  "brand": "Reserved",
+  "name": "Jeansy barrel z przeszyciami",
+  "url": "https://www.reserved.com/pl/pl/jeansy-barrel-z-przeszyciami-914om-50j",
+  "img": [
+   "https://static.reserved.com/media/catalog/product/cache/850/a4e40ebdc3e371adff845072e1c73f37/9/1/914OM-50J-050-1-1362381.jpg"
+  ],
+  "price": 79.99,
+  "old": 139.99,
+  "low30": 139.99,
+  "sex": "k",
+  "cat": "spodnie",
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42",
+   "44"
+  ],
+  "color": "niebieski",
+  "low": false,
+  "chk": "2026-12-25",
+  "first": "2026-12-23",
+  "min": 79.99,
+  "hist": [
+   [
+    "2026-12-23",
+    79.99
+   ]
+  ]
+ },
+ {
+  "id": "reserved:914OM-55J",
+  "shop": "reserved",
+  "brand": "Reserved",
+  "name": "Jeansy barrel z przeszyciami",
+  "url": "https://www.reserved.com/pl/pl/jeansy-barrel-z-przeszyciami-914om-55j",
+  "img": [
+   "https://static.reserved.com/media/catalog/product/cache/850/a4e40ebdc3e371adff845072e1c73f37/9/1/914OM-55J-001-1-1376185.jpg"
+  ],
+  "price": 79.99,
+  "old": 139.99,
+  "low30": 139.99,
+  "sex": "k",
+  "cat": "spodnie",
+  "sizes": [
+   "34",
+   "36",
+   "38",
+   "40",
+   "42",
+   "44"
+  ],
+  "color": "niebieski",
+  "low": false,
+  "chk": "2026-12-25",
+  "first": "2026-12-23",
+  "min": 79.99,
+  "hist": [
+   [
+    "2026-12-23",
+    79.99
+   ]
+  ]
+ }
+]
