@@ -1,0 +1,43 @@
+Reserved algolia PRODUCT_RES_PL_PL
+  facet SALE: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  typ ceny: trafień 14517, pobrano 4000, przecenionych 2857, nowych 2857
+  clearance: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  special: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  promotion: trafień 11795, pobrano 4000, przecenionych 4000, nowych 1143
+  Reserved: 4000 rzeczy (typ ceny, promotion)
+Cropp algolia PRODUCT_CRO_PL_PL
+  facet SALE: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  typ ceny: trafień 3939, pobrano 2000, przecenionych 1430, nowych 1430
+  clearance: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  special: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  promotion: trafień 3369, pobrano 2000, przecenionych 2000, nowych 570
+  Cropp: 2000 rzeczy (typ ceny, promotion)
+House algolia PRODUCT_HOU_PL_PL
+  facet SALE: trafień 3188, pobrano 2000, przecenionych 1390, nowych 1390
+  typ ceny: trafień 3213, pobrano 2001, przecenionych 1391, nowych 1
+  clearance: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  special: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  promotion: trafień 2096, pobrano 1918, przecenionych 1918, nowych 527
+  House: 1918 rzeczy (facet SALE, typ ceny, promotion)
+Mohito algolia PRODUCT_MOH_PL_PL
+  facet SALE: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  typ ceny: trafień 3345, pobrano 1001, przecenionych 380, nowych 380
+  clearance: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  special: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  promotion: trafień 2724, pobrano 1001, przecenionych 1001, nowych 621
+  Mohito: 1001 rzeczy (typ ceny, promotion)
+Sinsay algolia PRODUCT_SIN_PL_PL
+  facet SALE: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  typ ceny: trafień 63744, pobrano 9065, przecenionych 1358, nowych 1358
+  clearance: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  special: trafień 0, pobrano 0, przecenionych 0, nowych 0
+  promotion: trafień 18809, pobrano 6171, przecenionych 6171, nowych 4813
+  Sinsay: 5173 rzeczy (typ ceny, promotion)
+  zara kat 2436823 status 404 + 0
+  zara kat 2419724 status 404 + 0
+  Zara: 0
+  zara: zostawiam 181 starych ofert
+  CCC: 2250 (stron 96)
+dostępność: sprawdzono 4500, dostępne 4485, wyprzedane 15, błędów 0
+po odrzuceniu wyprzedanych: 16487 z 16520
+RAZEM 16487 {'reserved': 4000, 'cropp': 2000, 'house': 1918, 'mohito': 1001, 'sinsay': 5173, 'zara': 0, 'ccc': 2250}
